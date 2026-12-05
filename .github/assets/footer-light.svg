@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 84" width="1200" height="84" role="img" aria-label="Static image archive maintained for personal notes.">
+  <defs>
+    <style>
+      .closing-en {
+        font-family: Georgia, 'Times New Roman', 'Palatino Linotype', serif;
+        font-style: italic;
+        font-size: 19px;
+        letter-spacing: 0.7px;
+        fill: #1F2328;
+      }
+      .closing-zh {
+        font-family: 'Noto Serif SC', 'Source Han Serif SC', 'Songti SC', 'PingFang SC', serif;
+        font-size: 13px;
+        letter-spacing: 2.6px;
+        fill: #57606A;
+      }
+    </style>
+    <linearGradient id="footerRuleLight" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#9A6E30" stop-opacity="0"/>
+      <stop offset="35%" stop-color="#9A6E30" stop-opacity="0.32"/>
+      <stop offset="50%" stop-color="#9A6E30" stop-opacity="0.72"/>
+      <stop offset="65%" stop-color="#9A6E30" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#9A6E30" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <line x1="260" y1="14" x2="940" y2="14" stroke="url(#footerRuleLight)" stroke-width="1"/>
+  <text x="600" y="48" text-anchor="middle" class="closing-en">Static assets, kept quiet and reachable.</text>
+  <text x="600" y="72" text-anchor="middle" class="closing-zh">保持路径稳定 · 按目录归档</text>
+</svg>

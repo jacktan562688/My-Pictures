@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 240" width="1200" height="240" role="img" aria-label="My Pictures — Personal Image Archive by @jacktan562688">
+  <defs>
+    <style>
+      .eyebrow {
+        font-family: ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace;
+        font-size: 12px;
+        letter-spacing: 3.2px;
+        fill: #C9A46A;
+      }
+      .title {
+        font-family: Georgia, 'Times New Roman', 'Palatino Linotype', serif;
+        font-size: 46px;
+        font-weight: 400;
+        letter-spacing: 0.6px;
+        fill: #EFE9DC;
+      }
+      .subtitle {
+        font-family: 'Noto Serif SC', 'Source Han Serif SC', 'Songti SC', 'PingFang SC', 'Microsoft YaHei', serif;
+        font-size: 16px;
+        letter-spacing: 1.8px;
+        fill: #8D96A8;
+      }
+      .meta {
+        font-family: ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace;
+        font-size: 11px;
+        letter-spacing: 1.6px;
+        fill: #6E7681;
+      }
+    </style>
+    <linearGradient id="bgDark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B0F15"/>
+      <stop offset="55%" stop-color="#101620"/>
+      <stop offset="100%" stop-color="#0D1117"/>
+    </linearGradient>
+    <radialGradient id="haloDark" cx="79%" cy="50%" r="42%">
+      <stop offset="0%" stop-color="#F6DFB3" stop-opacity="0.22"/>
+      <stop offset="32%" stop-color="#C9A46A" stop-opacity="0.12"/>
+      <stop offset="70%" stop-color="#C9A46A" stop-opacity="0.02"/>
+      <stop offset="100%" stop-color="#0D1117" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="accentRuleDark" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F6DFB3" stop-opacity="0.9"/>
+      <stop offset="55%" stop-color="#C9A46A" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#C9A46A" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="orbitStrokeDark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F6DFB3" stop-opacity="0.65"/>
+      <stop offset="50%" stop-color="#C9A46A" stop-opacity="0.2"/>
+      <stop offset="100%" stop-color="#30363D" stop-opacity="0.1"/>
+    </linearGradient>
+    <clipPath id="cardClipDark">
+      <rect x="1" y="1" width="1198" height="238" rx="14"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#cardClipDark)">
+    <rect x="0" y="0" width="1200" height="240" fill="url(#bgDark)"/>
+    <rect x="0" y="0" width="1200" height="240" fill="url(#haloDark)"/>
+
+    <!-- Subtle viewfinder / aperture geometry on right -->
+    <g opacity="0.9">
+      <circle cx="950" cy="120" r="148" fill="none" stroke="url(#orbitStrokeDark)" stroke-width="1"/>
+      <circle cx="950" cy="120" r="98" fill="none" stroke="#C9A46A" stroke-opacity="0.22" stroke-width="1" stroke-dasharray="3 6"/>
+      <circle cx="950" cy="120" r="52" fill="#0B0F15" fill-opacity="0.72" stroke="#F6DFB3" stroke-opacity="0.48" stroke-width="1.2"/>
+      <ellipse cx="950" cy="120" rx="188" ry="34" transform="rotate(-14 950 120)" fill="none" stroke="url(#orbitStrokeDark)" stroke-width="1.1"/>
+      <line x1="780" y1="120" x2="1120" y2="120" stroke="#C9A46A" stroke-opacity="0.16" stroke-width="1"/>
+      <line x1="950" y1="24" x2="950" y2="216" stroke="#C9A46A" stroke-opacity="0.14" stroke-width="1"/>
+      <circle cx="950" cy="120" r="3" fill="#F6DFB3"/>
+      <circle cx="1044" cy="96" r="2.2" fill="#E8C98E" fill-opacity="0.85"/>
+    </g>
+
+    <!-- Viewfinder corner ticks -->
+    <g stroke="#C9A46A" stroke-opacity="0.42" stroke-width="1.2" fill="none">
+      <path d="M 32 46 L 32 32 L 46 32"/>
+      <path d="M 1154 32 L 1168 32 L 1168 46"/>
+      <path d="M 32 194 L 32 208 L 46 208"/>
+      <path d="M 1154 208 L 1168 208 L 1168 194"/>
+    </g>
+
+    <!-- Typography -->
+    <text x="68" y="74" class="eyebrow">JACKTAN562688 · IMAGE ARCHIVE</text>
+    <text x="68" y="132" class="title">My Pictures</text>
+    <line x1="68" y1="152" x2="368" y2="152" stroke="url(#accentRuleDark)" stroke-width="1.2"/>
+    <text x="68" y="183" class="subtitle">个人笔记与技术文档的静态图床</text>
+    <text x="68" y="206" class="meta">PICGO · GITHUB RAW · JSDELIVR CDN</text>
+  </g>
+
+  <rect x="1" y="1" width="1198" height="238" rx="14" fill="none" stroke="#30363D" stroke-width="1"/>
+</svg>
