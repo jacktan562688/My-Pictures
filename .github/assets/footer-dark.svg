@@ -1,29 +1,128 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 84" width="1200" height="84" role="img" aria-label="Static image archive maintained for personal notes.">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 98" width="1200" height="98" shape-rendering="crispEdges" role="img" aria-label="Build, store, link — pixel-brick image archive.">
   <defs>
     <style>
       .closing-en {
-        font-family: Georgia, 'Times New Roman', 'Palatino Linotype', serif;
-        font-style: italic;
-        font-size: 19px;
-        letter-spacing: 0.7px;
-        fill: #D5CEBE;
+        font-family: ui-monospace, 'Cascadia Mono', 'SFMono-Regular', Menlo, Consolas, monospace;
+        font-size: 16px;
+        font-weight: 700;
+        letter-spacing: 4px;
+        fill: #E6E1D6;
       }
       .closing-zh {
-        font-family: 'Noto Serif SC', 'Source Han Serif SC', 'Songti SC', 'PingFang SC', serif;
+        font-family: 'PingFang SC', 'Microsoft YaHei', 'Noto Sans SC', system-ui, sans-serif;
         font-size: 13px;
-        letter-spacing: 2.6px;
-        fill: #8D96A8;
+        letter-spacing: 2px;
+        fill: #8E9BAE;
       }
     </style>
-    <linearGradient id="footerRuleDark" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#C9A46A" stop-opacity="0"/>
-      <stop offset="35%" stop-color="#C9A46A" stop-opacity="0.35"/>
-      <stop offset="50%" stop-color="#F2D29B" stop-opacity="0.78"/>
-      <stop offset="65%" stop-color="#C9A46A" stop-opacity="0.35"/>
-      <stop offset="100%" stop-color="#C9A46A" stop-opacity="0"/>
-    </linearGradient>
   </defs>
-  <line x1="260" y1="14" x2="940" y2="14" stroke="url(#footerRuleDark)" stroke-width="1"/>
-  <text x="600" y="48" text-anchor="middle" class="closing-en">Static assets, kept quiet and reachable.</text>
-  <text x="600" y="72" text-anchor="middle" class="closing-zh">保持路径稳定 · 按目录归档</text>
+
+  <rect x="240" y="10" width="720" height="2" fill="#2A3647"/>
+  <text x="600" y="34" text-anchor="middle" class="closing-en">BUILD · STORE · LINK</text>
+  <text x="600" y="54" text-anchor="middle" class="closing-zh">一块一图，稳稳拼好每篇笔记的插图</text>
+  <rect x="461" y="70" width="10" height="4" fill="#3B82F6"/>
+    <rect x="461" y="70" width="10" height="2" fill="#80B6FF"/>
+    <rect x="461" y="70" width="2" height="4" fill="#80B6FF"/>
+    <rect x="469" y="70" width="2" height="4" fill="#1E51B5"/>
+    <path d="M461,74 V70 H471 V74" fill="none" stroke="#090D13" stroke-width="1.5"/>
+    <rect x="481" y="70" width="10" height="4" fill="#3B82F6"/>
+    <rect x="481" y="70" width="10" height="2" fill="#80B6FF"/>
+    <rect x="481" y="70" width="2" height="4" fill="#80B6FF"/>
+    <rect x="489" y="70" width="2" height="4" fill="#1E51B5"/>
+    <path d="M481,74 V70 H491 V74" fill="none" stroke="#090D13" stroke-width="1.5"/>
+    <rect x="501" y="70" width="10" height="4" fill="#3B82F6"/>
+    <rect x="501" y="70" width="10" height="2" fill="#80B6FF"/>
+    <rect x="501" y="70" width="2" height="4" fill="#80B6FF"/>
+    <rect x="509" y="70" width="2" height="4" fill="#1E51B5"/>
+    <path d="M501,74 V70 H511 V74" fill="none" stroke="#090D13" stroke-width="1.5"/>
+    <rect x="456" y="74" width="60" height="14" fill="#3B82F6"/>
+    <rect x="456" y="74" width="60" height="4" fill="#80B6FF"/>
+    <rect x="456" y="74" width="4" height="14" fill="#80B6FF"/>
+    <rect x="456" y="83" width="60" height="5" fill="#1E51B5"/>
+    <rect x="512" y="74" width="4" height="14" fill="#1E51B5"/>
+    <rect x="462" y="80" width="4" height="4" fill="#80B6FF" opacity="0.65"/>
+    <rect x="456" y="74" width="60" height="14" fill="none" stroke="#090D13" stroke-width="1.5"/>
+  <rect x="521" y="70" width="10" height="4" fill="#E5534B"/>
+    <rect x="521" y="70" width="10" height="2" fill="#FF857D"/>
+    <rect x="521" y="70" width="2" height="4" fill="#FF857D"/>
+    <rect x="529" y="70" width="2" height="4" fill="#A52C26"/>
+    <path d="M521,74 V70 H531 V74" fill="none" stroke="#090D13" stroke-width="1.5"/>
+    <rect x="541" y="70" width="10" height="4" fill="#E5534B"/>
+    <rect x="541" y="70" width="10" height="2" fill="#FF857D"/>
+    <rect x="541" y="70" width="2" height="4" fill="#FF857D"/>
+    <rect x="549" y="70" width="2" height="4" fill="#A52C26"/>
+    <path d="M541,74 V70 H551 V74" fill="none" stroke="#090D13" stroke-width="1.5"/>
+    <rect x="516" y="74" width="40" height="14" fill="#E5534B"/>
+    <rect x="516" y="74" width="40" height="4" fill="#FF857D"/>
+    <rect x="516" y="74" width="4" height="14" fill="#FF857D"/>
+    <rect x="516" y="83" width="40" height="5" fill="#A52C26"/>
+    <rect x="552" y="74" width="4" height="14" fill="#A52C26"/>
+    <rect x="522" y="80" width="4" height="4" fill="#FF857D" opacity="0.65"/>
+    <rect x="516" y="74" width="40" height="14" fill="none" stroke="#090D13" stroke-width="1.5"/>
+  <rect x="561" y="70" width="10" height="4" fill="#F2B830"/>
+    <rect x="561" y="70" width="10" height="2" fill="#FFE07D"/>
+    <rect x="561" y="70" width="2" height="4" fill="#FFE07D"/>
+    <rect x="569" y="70" width="2" height="4" fill="#B77E11"/>
+    <path d="M561,74 V70 H571 V74" fill="none" stroke="#090D13" stroke-width="1.5"/>
+    <rect x="581" y="70" width="10" height="4" fill="#F2B830"/>
+    <rect x="581" y="70" width="10" height="2" fill="#FFE07D"/>
+    <rect x="581" y="70" width="2" height="4" fill="#FFE07D"/>
+    <rect x="589" y="70" width="2" height="4" fill="#B77E11"/>
+    <path d="M581,74 V70 H591 V74" fill="none" stroke="#090D13" stroke-width="1.5"/>
+    <rect x="601" y="70" width="10" height="4" fill="#F2B830"/>
+    <rect x="601" y="70" width="10" height="2" fill="#FFE07D"/>
+    <rect x="601" y="70" width="2" height="4" fill="#FFE07D"/>
+    <rect x="609" y="70" width="2" height="4" fill="#B77E11"/>
+    <path d="M601,74 V70 H611 V74" fill="none" stroke="#090D13" stroke-width="1.5"/>
+    <rect x="621" y="70" width="10" height="4" fill="#F2B830"/>
+    <rect x="621" y="70" width="10" height="2" fill="#FFE07D"/>
+    <rect x="621" y="70" width="2" height="4" fill="#FFE07D"/>
+    <rect x="629" y="70" width="2" height="4" fill="#B77E11"/>
+    <path d="M621,74 V70 H631 V74" fill="none" stroke="#090D13" stroke-width="1.5"/>
+    <rect x="556" y="74" width="80" height="14" fill="#F2B830"/>
+    <rect x="556" y="74" width="80" height="4" fill="#FFE07D"/>
+    <rect x="556" y="74" width="4" height="14" fill="#FFE07D"/>
+    <rect x="556" y="83" width="80" height="5" fill="#B77E11"/>
+    <rect x="632" y="74" width="4" height="14" fill="#B77E11"/>
+    <rect x="562" y="80" width="4" height="4" fill="#FFE07D" opacity="0.65"/>
+    <rect x="556" y="74" width="80" height="14" fill="none" stroke="#090D13" stroke-width="1.5"/>
+  <rect x="641" y="70" width="10" height="4" fill="#3FB950"/>
+    <rect x="641" y="70" width="10" height="2" fill="#7CE38B"/>
+    <rect x="641" y="70" width="2" height="4" fill="#7CE38B"/>
+    <rect x="649" y="70" width="2" height="4" fill="#217A32"/>
+    <path d="M641,74 V70 H651 V74" fill="none" stroke="#090D13" stroke-width="1.5"/>
+    <rect x="661" y="70" width="10" height="4" fill="#3FB950"/>
+    <rect x="661" y="70" width="10" height="2" fill="#7CE38B"/>
+    <rect x="661" y="70" width="2" height="4" fill="#7CE38B"/>
+    <rect x="669" y="70" width="2" height="4" fill="#217A32"/>
+    <path d="M661,74 V70 H671 V74" fill="none" stroke="#090D13" stroke-width="1.5"/>
+    <rect x="636" y="74" width="40" height="14" fill="#3FB950"/>
+    <rect x="636" y="74" width="40" height="4" fill="#7CE38B"/>
+    <rect x="636" y="74" width="4" height="14" fill="#7CE38B"/>
+    <rect x="636" y="83" width="40" height="5" fill="#217A32"/>
+    <rect x="672" y="74" width="4" height="14" fill="#217A32"/>
+    <rect x="642" y="80" width="4" height="4" fill="#7CE38B" opacity="0.65"/>
+    <rect x="636" y="74" width="40" height="14" fill="none" stroke="#090D13" stroke-width="1.5"/>
+  <rect x="681" y="70" width="10" height="4" fill="#A371F7"/>
+    <rect x="681" y="70" width="10" height="2" fill="#CBA6FF"/>
+    <rect x="681" y="70" width="2" height="4" fill="#CBA6FF"/>
+    <rect x="689" y="70" width="2" height="4" fill="#6A3EC2"/>
+    <path d="M681,74 V70 H691 V74" fill="none" stroke="#090D13" stroke-width="1.5"/>
+    <rect x="701" y="70" width="10" height="4" fill="#A371F7"/>
+    <rect x="701" y="70" width="10" height="2" fill="#CBA6FF"/>
+    <rect x="701" y="70" width="2" height="4" fill="#CBA6FF"/>
+    <rect x="709" y="70" width="2" height="4" fill="#6A3EC2"/>
+    <path d="M701,74 V70 H711 V74" fill="none" stroke="#090D13" stroke-width="1.5"/>
+    <rect x="721" y="70" width="10" height="4" fill="#A371F7"/>
+    <rect x="721" y="70" width="10" height="2" fill="#CBA6FF"/>
+    <rect x="721" y="70" width="2" height="4" fill="#CBA6FF"/>
+    <rect x="729" y="70" width="2" height="4" fill="#6A3EC2"/>
+    <path d="M721,74 V70 H731 V74" fill="none" stroke="#090D13" stroke-width="1.5"/>
+    <rect x="676" y="74" width="60" height="14" fill="#A371F7"/>
+    <rect x="676" y="74" width="60" height="4" fill="#CBA6FF"/>
+    <rect x="676" y="74" width="4" height="14" fill="#CBA6FF"/>
+    <rect x="676" y="83" width="60" height="5" fill="#6A3EC2"/>
+    <rect x="732" y="74" width="4" height="14" fill="#6A3EC2"/>
+    <rect x="682" y="80" width="4" height="4" fill="#CBA6FF" opacity="0.65"/>
+    <rect x="676" y="74" width="60" height="14" fill="none" stroke="#090D13" stroke-width="1.5"/>
 </svg>

@@ -8,7 +8,7 @@
 
 <br>
 
-个人笔记与技术文档的公开图床，配合 PicGo 上传管理。已有图片的路径保持稳定，方便长期引用。
+个人笔记与技术文档的像素积木图床，配合 PicGo 上传归档。已有图片路径保持稳定，随时拼进文档。
 
 <p align="center">
   <picture>
@@ -18,9 +18,9 @@
   </picture>
 </p>
 
-### Collections · 图库目录
+### Brick Box · 图库积木盒
 
-<sub>随图片上传自动更新统计与缩略图预览 · 默认折叠以保持页面清爽</sub>
+<sub>每次上传新图后自动更新目录统计与缩略图墙 · 预览区默认折叠</sub>
 
 <!-- GALLERY:START -->
 > 当前收录 **1** 个目录 · **23** 张图片 · 共 **2.17 MB**
@@ -30,7 +30,7 @@
 | [Hardware-KB](./Hardware-KB) | 23 张 | 2.17 MB | 21 PNG · 1 JPG · 1 SVG | [进入目录](./Hardware-KB) |
 
 <details>
-<summary><strong>展开缩略图预览 · Hardware-KB（23 张）</strong></summary>
+<summary><strong>展开积木图墙 · Hardware-KB（23 张）</strong></summary>
 
 <table>
 <tr>
@@ -87,7 +87,7 @@
   </picture>
 </p>
 
-### Link Format · 外链速查
+### Link Bricks · 外链速查
 
 - **GitHub Raw**：`https://raw.githubusercontent.com/jacktan562688/My-Pictures/main/<目录>/<文件名>`
 - **jsDelivr CDN**：`https://cdn.jsdelivr.net/gh/jacktan562688/My-Pictures@main/<目录>/<文件名>`
@@ -106,6 +106,6 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/footer-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="./.github/assets/footer-light.svg">
-    <img alt="Static assets, kept quiet and reachable." src="./.github/assets/footer-dark.svg" width="100%">
+    <img alt="Build, store, link — pixel-brick image archive." src="./.github/assets/footer-dark.svg" width="100%">
   </picture>
 </p>

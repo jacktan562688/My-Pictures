@@ -210,7 +210,7 @@ def render_gallery_details(
             else f"（{len(items)} 张）"
         )
         lines.append("<details>")
-        lines.append(f"<summary><strong>展开缩略图预览 · {label}{summary_suffix}</strong></summary>")
+        lines.append(f"<summary><strong>展开积木图墙 · {label}{summary_suffix}</strong></summary>")
         lines.append("")
         lines.append("<table>")
 
